@@ -1,0 +1,203 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "FrontOfficeLink.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/link": {
+      "post": {
+        "tags": [
+          "WorkflowCaselink"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/link/{id}": {
+      "get": {
+        "tags": [
+          "WorkflowCaselink"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "WorkflowCaselink"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/WFCaseLinkDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "WorkflowCaselink"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/link/source/{sourceCaseId}": {
+      "get": {
+        "tags": [
+          "WorkflowCaselink"
+        ],
+        "parameters": [
+          {
+            "name": "sourceCaseId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int64"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "WFCaseLinkDto": {
+        "type": "object",
+        "properties": {
+          "sourceCaseId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "linkType": {
+            "$ref": "#/components/schemas/WFCaseLinkType"
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "createdByUserId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "sourceMainEntityId": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "status": {
+            "$ref": "#/components/schemas/WFCaseLinkStatus"
+          },
+          "sourceAppId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "sourceMainEntityName": {
+            "type": "string",
+            "nullable": true
+          },
+          "sourceWFClassName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WFCaseLinkStatus": {
+        "enum": [
+          "Pending"
+        ],
+        "type": "string"
+      },
+      "WFCaseLinkType": {
+        "enum": [
+          "Related"
+        ],
+        "type": "string"
+      }
+    }
+  }
+}

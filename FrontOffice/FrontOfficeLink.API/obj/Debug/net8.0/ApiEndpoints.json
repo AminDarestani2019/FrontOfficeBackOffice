@@ -1,0 +1,87 @@
+[
+  {
+    "ContainingType": "FrontOfficeLink.API.Controllers.WorkflowCaselinkController",
+    "Method": "Create",
+    "RelativePath": "api/link",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "FrontOfficeLink.Application.DTOs.WFCaseLinkDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FrontOfficeLink.API.Controllers.WorkflowCaselinkController",
+    "Method": "GetById",
+    "RelativePath": "api/link/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FrontOfficeLink.API.Controllers.WorkflowCaselinkController",
+    "Method": "Update",
+    "RelativePath": "api/link/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "FrontOfficeLink.Application.DTOs.WFCaseLinkDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FrontOfficeLink.API.Controllers.WorkflowCaselinkController",
+    "Method": "Delete",
+    "RelativePath": "api/link/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FrontOfficeLink.API.Controllers.WorkflowCaselinkController",
+    "Method": "GetBySourceCaseId",
+    "RelativePath": "api/link/source/{sourceCaseId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sourceCaseId",
+        "Type": "System.Int64",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\bin\Debug\net8.0\FrontOfficeLink.Domain.deps.json
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\bin\Debug\net8.0\FrontOfficeLink.Domain.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\bin\Debug\net8.0\FrontOfficeLink.Domain.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\refint\FrontOfficeLink.Domain.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\FrontOfficeLink.Domain.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Domain\obj\Debug\net8.0\ref\FrontOfficeLink.Domain.dll

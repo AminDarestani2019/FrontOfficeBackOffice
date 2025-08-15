@@ -1,0 +1,89 @@
+﻿@page
+@model IndexModel
+@using FrontOfficeLink.Domain.Enums  
+@{
+    ViewData["Title"] = "Links";
+}
+
+<h3>Add New Link</h3>
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label">SourceCaseId</label>
+        <input class="form-control" asp-for="NewLink.SourceCaseId" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">LinkType</label>
+        <select class="form-control" asp-for="NewLink.LinkType" asp-items="Html.GetEnumSelectList<WFCaseLinkType>()">
+            <option value="">-- Select LinkType --</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Status</label>
+        <select class="form-control" asp-for="NewLink.Status" asp-items="Html.GetEnumSelectList<WFCaseLinkStatus>()">
+            <option value="">-- Select Status --</option>
+        </select>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">CreatedByUserId</label>
+        <input class="form-control" asp-for="NewLink.CreatedByUserId" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">SourceMainEntityId</label>
+        <input class="form-control" asp-for="NewLink.SourceMainEntityId" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">SourceAppId</label>
+        <input class="form-control" asp-for="NewLink.SourceAppId" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">SourceMainEntityName</label>
+        <input class="form-control" asp-for="NewLink.SourceMainEntityName" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">SourceWFClassName</label>
+        <input class="form-control" asp-for="NewLink.SourceWFClassName" />
+    </div>
+
+    <!-- CreatedAt can be hidden and set in the PageModel -->
+    <input type="hidden" asp-for="NewLink.CreatedAt" />
+
+    <button class="btn btn-primary" type="submit">Add Link</button>
+</form>
+
+<hr />
+
+
+
+<h3>Links</h3>
+
+@if (Model.Links == null || Model.Links.Count == 0)
+{
+    <p><em>No data found.</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>SourceCaseId</th>
+                <th>TargetCaseId</th>
+                <th>LinkType</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var link in Model.Links)
+            {
+                <tr>
+                    <td>@link.Id</td>
+                    <td>@link.SourceCaseId</td>
+                    <td>@link.TargetCaseId</td>
+                    <td>@link.LinkType</td>
+                    <td>@link.Status</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

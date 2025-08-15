@@ -1,0 +1,17 @@
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Infrastructure.deps.json
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Infrastructure.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Infrastructure.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Application.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Domain.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Application.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\bin\Debug\net8.0\FrontOfficeLink.Domain.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOff.0D4F42CD.Up2Date
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\refint\FrontOfficeLink.Infrastructure.dll
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\FrontOfficeLink.Infrastructure.pdb
+C:\Users\ASUS\Desktop\rayanPardazKavosh\FrontOffice\FrontOfficeLink.Infrastructure\obj\Debug\net8.0\ref\FrontOfficeLink.Infrastructure.dll

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "FrontOfficeLink.API\\FrontOfficeLink.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ShowData\\ShowData.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
